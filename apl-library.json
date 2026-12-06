@@ -1,0 +1,20 @@
+{
+  "name": "otio_fcpx_xml_adapter",
+  "package": "otio-fcpx-xml-adapter",
+  "version": "1.0.0",
+  "title": "مكتبة otio_fcpx_xml_adapter — مكتبة otio_fcpx_xml_adapter للغة APL للغة APL",
+  "description": "مكتبة otio_fcpx_xml_adapter للغة APL. كلمات عربية للغة APL تلف حزمة otio_fcpx_xml_adapter.",
+  "entry": "otio_fcpx_xml_adapter_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "otio-fcpx-xml-adapter"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "otio_fcpx_xml_adapter"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-otio_fcpx_xml_adapter"
+}
