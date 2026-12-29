@@ -1,3 +1,5 @@
+Last updated: 2026-12-06
+
 # مكتبة otio_fcpx_xml_adapter للغة APL
 
 مكتبة otio_fcpx_xml_adapter للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `otio_fcpx_xml_adapter`.
